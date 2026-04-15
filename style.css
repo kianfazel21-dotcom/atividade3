@@ -1,0 +1,23 @@
+body{
+    font-family: helvetica;
+    background-color: #666;
+    color: white;
+    
+}    
+div h1{
+    position: center;
+    background-color: white;
+    color: black;
+}
+nav{
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    border-bottom: 1px solid white;
+    list-style: none;
+    align-items: center;
+}
+table{
+    display: flex;
+    justify-content: center;
+}
